@@ -47,7 +47,7 @@ static const PROGMEM LedTiming _ledTimings[] = {
  { 400,  850,  800,  450,  300 },  // FW1906 GRBCW
  { 300,  790,  790,  300,  300 },  // WS2805 RGBCW
  { 300,  900,  900,  300,  250 },  // SM16825 (16-bit)
- {2917, 2333, 4917, 5500,   36 },  // Hello Fairy two-wire curtain - output inverted! (RMT sends reset + 2.5us: 38.5us marker)
+ {1500, 2500, 1500, 8000,   36 },  // Hello Fairy two-wire curtain - output inverted! Centred in the measured windows (RMT sends reset + 2.5us: 38.5us pause)
 };
 
 static inline uint8_t getTimingIndex(uint8_t wledType) {
