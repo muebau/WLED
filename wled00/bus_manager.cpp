@@ -470,6 +470,9 @@ std::vector<LEDType> BusDigital::getLEDTypes() {
     {TYPE_SM16825,       "D",  PSTR("SM16825 RGBCCT")},
     {TYPE_WS2812_1CH_X3, "D",  PSTR("WS2811 White")},
     {TYPE_WS2812_WWA,    "D",  PSTR("WS281x WWA")}, // amber = WW
+    #if WLED_MAX_RMT_CHANNELS > 0
+    {TYPE_HELLOFAIRY,    "D",  PSTR("Hello Fairy 2-wire RGB")}, // RMT only, output drives a low-side MOSFET
+    #endif
     {TYPE_WS2801,        "2P", PSTR("WS2801 RGB")},
     {TYPE_APA102,        "2P", PSTR("APA102 RGB")},
     {TYPE_LPD8806,       "2P", PSTR("LPD8806 RGB")},
